@@ -40,6 +40,7 @@ The OPTIONS lump (originally from mbf) allows wad authors to set a series of var
 | comp_friendlyspawn    | Spawned things inherit the friend attribute from the source    |
 | comp_voodooscroller   | Voodoo dolls on slow scrollers move too slowly                 |
 | comp_reservedlineflag | The line flag 0x0800 disables extended flags                   |
+| comp_thingsectorlight | Sprites are lit up by the average of transferred light levels  |
 
 ### MBF21 Defaults
 
@@ -83,6 +84,7 @@ comp_ledgeblock 1
 comp_friendlyspawn 1
 comp_voodooscroller 0
 comp_reservedlineflag 1
+comp_thingsectorlight 0
 ```
 
 ### MBF Defaults
@@ -126,6 +128,7 @@ comp_ledgeblock 0
 comp_friendlyspawn 1
 comp_voodooscroller 1
 comp_reservedlineflag 1
+comp_thingsectorlight 1
 ```
 
 ### Boom
@@ -169,6 +172,7 @@ comp_ledgeblock 0
 comp_friendlyspawn 1
 comp_voodooscroller 0
 comp_reservedlineflag 1
+comp_thingsectorlight 0
 ```
 
 ### Doom 2
@@ -212,6 +216,7 @@ comp_ledgeblock 1
 comp_friendlyspawn 1
 comp_voodooscroller 0
 comp_reservedlineflag 1
+comp_thingsectorlight 0
 ```
 
 ### Ultimate Doom
@@ -255,4 +260,5 @@ comp_ledgeblock 1
 comp_friendlyspawn 1
 comp_voodooscroller 0
 comp_reservedlineflag 1
+comp_thingsectorlight 0
 ```
