@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> See [doom-cross-port-collab/mbf21](https://github.com/doom-cross-port-collab/mbf21) for newer versions of MBF21.
+
 # Modder's Best Friend aka MBF21 v1.4
 MBF21 is the next step in the classical / conservative feature progression from doom to boom to mbf. The project has these goals:
 
